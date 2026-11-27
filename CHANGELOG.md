@@ -17,3 +17,4 @@
 ## [1.2.0] - Migrate from cocoapods to SPM dependency in iOS project
 ## [1.3.0] - Redesign, update android sdk 3.9.1 and ios sdk 4.0.1
 ## [1.4.0] - Update android sdk 3.10.2 and ios sdk 4.0.7
+## [1.4.1] - Update android sdk 3.11.2 and ios sdk 4.0.9. Keep msdk resources resolved by name when the app enables shrinkResources
